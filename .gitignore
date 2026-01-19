@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (keep samples only)
+data/*
+!data/.gitkeep
+
+# Figures (optional: keep exported plots if you want)
+# figures/*
+# !figures/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
