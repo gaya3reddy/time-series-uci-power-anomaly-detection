@@ -3,7 +3,7 @@
 ## Branching
 - Default branch: `main`
 - Work in a feature branch named after you:
-  - `ray-eda`
+  - `Gayathri-eda`
   - `priya-modeling`
   - `sushmita-anomaly`
 
