@@ -1,7 +1,7 @@
 # Time Series Project — UCI Household Power Consumption (Anomaly Detection + Forecasting)
 
 ## Team
-- **Ray (Gayathri Pamuluru)** — Dataset selection, EDA, anomaly characterization, preprocessing baseline, presentation (dataset section)
+- **Gayathri Pamuluru** — Dataset selection, EDA, anomaly characterization, preprocessing baseline
 - **Priya** — Forecasting/modeling + evaluation
 - **Sushmita** — Anomaly detection + error analysis (false positives/false negatives)
 
@@ -27,44 +27,20 @@ Typical columns (depending on version/preprocessing):
 
 Time index is built from the original `Date` + `Time` fields.
 
-## What counts as an anomaly in this project
-We treat anomalies as **time periods that deviate from expected data/behavior**. In this project, anomalies may include:
-- **Missing data / blackout windows:** contiguous intervals with NaNs, especially full-day gaps
-- **Partial missingness:** days with unusually low data coverage (e.g., only a small fraction of minutes present)
-- **Value anomalies (optional):** extreme spikes/drops that are unlikely under normal consumption patterns
-
-> Final anomaly taxonomy (and thresholds) should be aligned across the team so EDA, modeling, and detection use consistent definitions.
-
-## Dataset statistics (to be filled from EDA)
-Update these after running the EDA notebook:
-- Total time span: `TBD`
-- Sampling frequency: `TBD`
-- % missing timestamps (minute-level): `TBD`
-- # blackout days (100% missing): `TBD`
-- % blackout days: `TBD`
-- Other anomaly counts (if defined): `TBD`
-
-## Deliverables mapping (who owns what)
-- **README (this file):** all team members, Ray to maintain structure
-- **EDA notebook:** `notebooks/eda/` (Ray)
-- **Modeling notebook(s):** `notebooks/modeling/` (Priya)
-- **Anomaly detection notebook(s):** `notebooks/anomaly_detection/` (Sushmita)
-- **Slides:** `docs/` (team)
-
 ## Repository structure
 ```
 .
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── data/                      # not committed (raw/processed); keep small samples only
-├── figures/                   # exported plots for slides/report
+├── data/                      
+├── figures/                   
 ├── notebooks/
 │   ├── eda/
 │   ├── modeling/
 │   └── anomaly_detection/
-├── src/                       # optional reusable python modules
-└── docs/                      # assignment instructions, notes, slides drafts
+├── src/                       
+└── docs/                      
 ```
 
 ## Setup
@@ -82,11 +58,9 @@ pip install -r requirements.txt
 ## Collaboration workflow (simple)
 - Main branch: `main`
 - Each member works in their own branch:
-  - `ray-eda`
+  - `Gayathri-eda`
   - `priya-modeling`
-  - `sushmita-anomaly`
+  - `sushmita-anomaly-detection`
 - Use pull requests for merges.
 
-## Notes
-- Do **not** commit the full raw dataset to GitHub if it is large.
-- Prefer a small sample file for debugging + a download/prep instruction for the full dataset.
+
